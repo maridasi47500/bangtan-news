@@ -11,3 +11,9 @@ $ sh mysite.sh
 
 
 # bangtan-news
+![alt text](band1.png)
+![alt text](band2.png)
+![alt text](band3.png)
+![alt text](band4.png)
+![alt text](band5.png)
+![alt text](band6.png)
